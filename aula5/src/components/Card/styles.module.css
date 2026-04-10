@@ -1,0 +1,80 @@
+:host,html {
+    font-family: ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;
+    font-feature-settings: normal;
+}
+
+.container {
+    font-family: inherit;
+    background-color: #18181c;
+    border-radius: 1rem;
+    display: flex;
+    gap: 4rem;
+    height: 30rem;
+    margin: 10Px auto;
+    padding: 4rem;
+    width: 50rem;
+}
+
+.capa {
+    border: 8px solid #000000;
+    box-shadow: 0 24px 32px -26px rgba(0,0,0,0)
+}
+
+.title{
+    font-size: 2rem;
+    text-align: left;
+    color: rgb(255, 255, 255)
+}
+
+.title:hover{
+    color: #1ed760;
+    
+}
+
+.descricao {
+    color: #f8f8f8;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-top: 1rem;
+    text-align: justify;
+    font-family: inherit;
+}
+
+.button {
+    background-color: #1ed760;
+    border: 0;
+    border-radius: 5rem;
+    box-shadow: 0 2px 4px rgba(119, 119, 119, 0.2);
+    color: rgb(255, 255, 255);
+    font-size: 1rem;
+    margin-top: 2rem;
+    padding: 0.75em 1.25em;
+    transition: 0.3s;
+}
+
+.button:hover {
+    cursor: pointer;
+    margin-left: 0.5rem;
+}
+
+.autor {
+    color: #9ea1a3;
+    text-align: left;
+    font-size: 1.5rem;
+}
+
+.autor:hover {
+    color: aliceblue;
+}
+
+.genero {
+    background-color: #2f2f36;
+    border-radius: 999px;
+    padding: 6px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 0.2s;
+}
